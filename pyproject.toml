@@ -1,0 +1,9 @@
+[project]
+name = "treasury-bill-yield-alert"
+version = "0.1.0"
+description = "Email alerts for Treasury bill auction yields above a threshold"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+package = false
